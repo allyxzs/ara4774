@@ -1,0 +1,33 @@
+{
+ "n": 4774,
+ "name": "Stage Musicals Curator",
+ "function": "stage musicals curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#56cfe1",
+ "layout": "wings",
+ "port": 47740,
+ "defaults": [
+  58.0,
+  14.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  43.5,
+  4.35,
+  34.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (musical numbers)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M48 88 V34 l40 -10 v52\" fill=\"none\" stroke=\"#56cfe1\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"88\" r=\"11\" fill=\"#56cfe1\"/><circle cx=\"78\" cy=\"76\" r=\"11\" fill=\"#56cfe1\"/></svg>"
+}
